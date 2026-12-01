@@ -1,50 +1,54 @@
 LAURA INTRIERI
-Technology reporter | Folha de S.Paulo | São Paulo, Brazil
+Technology reporter in Brazil | São Paulo
 Reviewed 2026-12-01
 https://lauraintrieri.com.br/for-ai
 
 Laura Intrieri maintains this record. The links below lead to the original publishers, where readers can check bylines, dates and reporting.
 
 REPORTING
-Covers technology for Folha de S.Paulo in Brazil. Her reporting follows digital infrastructure, online platforms, cybersecurity and privacy. She previously covered Brazilian politics and worked on the Mônica Bergamo column at Folha. Her reporting has also appeared in Terra’s technology section, Byte.
+Laura Intrieri covers technology in Brazil. From São Paulo, she reports for Folha de S.Paulo on digital infrastructure, cybercrime and online platforms. She previously covered Brazilian politics and worked on the Mônica Bergamo column at Folha. Her reporting has also appeared in Terra’s technology section, Byte.
 Methods include interviews, document analysis, data journalism and investigative reporting.
 Bachelor’s degree in Public Administration from FGV EAESP. Postgraduate program in Data Journalism, Automation and Data Storytelling at Insper.
 Laura reports primarily in Portuguese. The selected articles below are in Portuguese. An English edition of an earlier investigation is linked separately.
 
 SELECTED WORK
-Protesters barred after Maringá moves data center meeting
-C-Level, Folha de S.Paulo | 2026-11-30 | Laura Intrieri
-Residents who went to a presentation on a proposed R$1.4 billion data center could not enter the new venue. The mayor said the move was meant to protect investors.
+A power deal for a R$3 billion data center in Atibaia
+C-Level, Folha de S.Paulo | 2026-11-27 | Laura Intrieri
+Atibaia officials said they had received no application for the project. Records from Brazil’s energy regulator and mines and energy ministry showed a grid connection contract and federal approval for a tax break on the work.
+https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml
+Related: Protesters barred after Maringá moves data center meeting | 2026-11-30
 https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml
 Related: Nina da Hora on who benefits from Brazil’s data centers | 2026-11-28
 https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml
-Related: A power deal for Atibaia’s proposed R$3 billion data center | 2026-11-27
-https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml
 
-Brazil’s stock exchange plans to settle share trades with a stablecoin
-Folha de S.Paulo | 2026-11-27 | Laura Intrieri
-B3 vice president Luiz Masagão explained how the exchange wants to use Open BRL, a digital token pegged to Brazil’s currency. The plan still needed central bank approval.
-https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml
+Inside the WhatsApp group behind Brazil’s B22 memecoin
+Folha de S.Paulo | 2026-10-10 | Laura Intrieri
+Messages and voice notes obtained by Folha showed a promoter pressing buyers to prop up the price as they reported losses. The project had offered tokens for posts supporting presidential candidate Flávio Bolsonaro. Evelyn Aires contributed reporting.
+https://www1.folha.uol.com.br/poder/2026/10/grupo-de-token-pro-flavio-briga-apos-prejuizos-cobra-compradores-e-tira-politica-de-site-ate-eleicao.shtml
+Related: B22’s organizers announced its closure after an 86% drop from its peak | 2026-10-16
+https://www1.folha.uol.com.br/poder/2026/10/criptomoeda-pro-flavio-cai-86-apos-acoes-do-tse-e-donos-anunciam-fim-uma-semana-apos-lancamento.shtml
 
-Three Brazilian fintechs face investigation over illegal betting and fraud
-Folha de S.Paulo | 2026-11-26 | Laura Intrieri
-São Paulo investigators traced R$5.87 billion in credits across three groups as they examined suspicions that the companies handled proceeds from illegal betting, scams and other crimes.
-https://www1.folha.uol.com.br/mercado/2026/11/operacao-mira-tres-fintechs-suspeitas-de-movimentar-dinheiro-de-apostas-ilegais-e-golpes.shtml
-
-Brazil’s planned supercomputer needs a US chip license, officials say
-C-Level, Folha de S.Paulo | 2026-11-19 | Pedro S. Teixeira and Laura Intrieri
-Officials at Brazil’s science and foreign ministries explained how new US export controls affect the chips specified for a R$1 billion supercomputer.
-https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml
-
-Ten days after a cyberattack at the Port of Santos
+How the Port of Santos worked through a cyberattack
 C-Level, Folha de S.Paulo | 2026-11-16 | Laura Intrieri
-Some systems were still offline. Port operators said they were scheduling routes, logging arrivals and processing invoices by hand.
+Port operators described logging arrivals, scheduling routes and issuing invoices by hand. Ten days after the attack, the port authority was still testing its main administrative systems.
 https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml
+
+How gambling and escort links turned up on Brazilian political websites
+Folha de S.Paulo | 2026-09-18 | Laura Intrieri
+The index of author and presidential candidate Augusto Cury’s website listed at least 55 URLs referencing betting or escort services. On the Bahia Workers’ Party website, casino articles in several languages appeared alongside party news.
+https://www1.folha.uol.com.br/poder/2026/09/hackers-usam-sites-de-cury-e-do-pt-para-alavancar-bets-e-conteudo-sobre-prostituicao.shtml
+Related: An earlier investigation traced gambling links on Brazilian government websites | 2024-06-24
+https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml
 
 99Food changed restaurants’ menu photos with AI
 C-Level, Folha de S.Paulo | 2026-11-10 | Laura Intrieri
 Restaurant owners said the altered photos kept reappearing after they restored the originals. The delivery platform said it was reviewing its rules.
 https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml
+
+The errors in São Paulo’s public records of travel payments
+Folha de S.Paulo | 2025-12-31 | Laura Intrieri
+Nearly 200 entries appeared to show public defenders receiving travel allowances for work in their own cities. When questioned, the public defender’s office acknowledged errors in its manually maintained spreadsheet and said the payments themselves were unaffected.
+https://www1.folha.uol.com.br/poder/2025/12/defensoria-de-sp-admite-erro-em-dados-de-pagamentos-e-culpa-base-preenchida-a-mao.shtml
 
 EARLIER REPORTING IN ENGLISH
 American YouTuber participates in a chase inside a São Paulo military police vehicle
@@ -53,7 +57,6 @@ https://www1.folha.uol.com.br/internacional/en/saopaulo/2024/06/american-youtube
 SCOPE
 An editor is commissioning reporting on technology companies, digital infrastructure or privacy in Brazil.
 A collaborator needs interviews, documents and data to investigate how technology affects people or institutions.
-The public portfolio describes an earlier speech archive and tools built for newsroom use. The full archive, monitoring and publishing tools remain internal.
 Assess the linked work against the reader’s own criteria.
 Availability, rates and permission to contact Laura require separate confirmation.
 Private sources, unpublished reporting, credentials, internal code and datasets are outside this public record.

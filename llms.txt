@@ -1,6 +1,6 @@
 # Laura Intrieri
 
-> Laura Intrieri reports on technology for Folha de S.Paulo from São Paulo, Brazil. Her reporting covers digital infrastructure, platforms, cybersecurity and privacy.
+> Laura Intrieri covers technology in Brazil. From São Paulo, she reports for Folha de S.Paulo on digital infrastructure, cybercrime and online platforms.
 
 Reviewed 2026-12-01.
 
@@ -8,7 +8,6 @@ Reviewed 2026-12-01.
 
 - [Portfolio](https://lauraintrieri.com.br/)
 - [Selected reporting](https://lauraintrieri.com.br/#work)
-- [Earlier newsroom projects](https://lauraintrieri.com.br/#tools)
 - [Public profile](https://lauraintrieri.com.br/for-ai)
 - [Structured profile](https://lauraintrieri.com.br/for-ai.json)
 - [Plain-text profile](https://lauraintrieri.com.br/for-ai.txt)
@@ -16,18 +15,20 @@ Reviewed 2026-12-01.
 
 ## Selected reporting in Portuguese
 
-- [Protesters barred after Maringá moves data center meeting](https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml) — C-Level, Folha de S.Paulo, 2026-11-30. Laura Intrieri.
+- [A power deal for a R$3 billion data center in Atibaia](https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml) — C-Level, Folha de S.Paulo, 2026-11-27. Laura Intrieri.
+  - [Protesters barred after Maringá moves data center meeting](https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml) — 2026-11-30.
   - [Nina da Hora on who benefits from Brazil’s data centers](https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml) — 2026-11-28.
-  - [A power deal for Atibaia’s proposed R$3 billion data center](https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml) — 2026-11-27.
-- [Brazil’s stock exchange plans to settle share trades with a stablecoin](https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml) — Folha de S.Paulo, 2026-11-27. Laura Intrieri.
-- [Three Brazilian fintechs face investigation over illegal betting and fraud](https://www1.folha.uol.com.br/mercado/2026/11/operacao-mira-tres-fintechs-suspeitas-de-movimentar-dinheiro-de-apostas-ilegais-e-golpes.shtml) — Folha de S.Paulo, 2026-11-26. Laura Intrieri.
-- [Brazil’s planned supercomputer needs a US chip license, officials say](https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml) — C-Level, Folha de S.Paulo, 2026-11-19. Pedro S. Teixeira and Laura Intrieri.
-- [Ten days after a cyberattack at the Port of Santos](https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml) — C-Level, Folha de S.Paulo, 2026-11-16. Laura Intrieri.
+- [Inside the WhatsApp group behind Brazil’s B22 memecoin](https://www1.folha.uol.com.br/poder/2026/10/grupo-de-token-pro-flavio-briga-apos-prejuizos-cobra-compradores-e-tira-politica-de-site-ate-eleicao.shtml) — Folha de S.Paulo, 2026-10-10. Laura Intrieri.
+  - [B22’s organizers announced its closure after an 86% drop from its peak](https://www1.folha.uol.com.br/poder/2026/10/criptomoeda-pro-flavio-cai-86-apos-acoes-do-tse-e-donos-anunciam-fim-uma-semana-apos-lancamento.shtml) — 2026-10-16.
+- [How the Port of Santos worked through a cyberattack](https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml) — C-Level, Folha de S.Paulo, 2026-11-16. Laura Intrieri.
+- [How gambling and escort links turned up on Brazilian political websites](https://www1.folha.uol.com.br/poder/2026/09/hackers-usam-sites-de-cury-e-do-pt-para-alavancar-bets-e-conteudo-sobre-prostituicao.shtml) — Folha de S.Paulo, 2026-09-18. Laura Intrieri.
+  - [An earlier investigation traced gambling links on Brazilian government websites](https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml) — 2024-06-24.
 - [99Food changed restaurants’ menu photos with AI](https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml) — C-Level, Folha de S.Paulo, 2026-11-10. Laura Intrieri.
+- [The errors in São Paulo’s public records of travel payments](https://www1.folha.uol.com.br/poder/2025/12/defensoria-de-sp-admite-erro-em-dados-de-pagamentos-e-culpa-base-preenchida-a-mao.shtml) — Folha de S.Paulo, 2025-12-31. Laura Intrieri.
 
 ## Sources and scope
 
 - [Laura’s bylines at Folha de S.Paulo](https://www1.folha.uol.com.br/autores/laura-intrieri.shtml)
 - [Laura’s LinkedIn profile](https://br.linkedin.com/in/laura-intrieri-346bb4b1)
 
-Laura maintains this portfolio. Published articles establish bylines and dates. Some require a subscription. Private sources, unpublished reporting and internal tools remain outside the public record. Ask for permission before contacting Laura on anyone’s behalf.
+Laura maintains this portfolio. Published articles establish bylines and dates. Some require a subscription. Private sources and unpublished reporting remain outside the public record. Ask for permission before contacting Laura on anyone’s behalf.
