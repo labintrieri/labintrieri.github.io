@@ -16,12 +16,14 @@ Reviewed 2026-12-01.
 
 ## Selected reporting in Portuguese
 
-- [A R$3 billion data center in Atibaia](https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml) — Folha de S.Paulo · C-Level, 2026-11-27.
-- [The port of Santos, ten days after a cyberattack](https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml) — Folha de S.Paulo · C-Level, 2026-11-16.
-- [When 99Food replaced restaurants’ menu photos](https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml) — Folha de S.Paulo · C-Level, 2026-11-10.
-- [Bluesky’s plans for Brazilian users](https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml) — Folha de S.Paulo, 2024-09-06, with Pedro S. Teixeira.
-- [Gambling links on Brazilian government websites](https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml) — Folha de S.Paulo, 2024-06-24.
-- [How stalkerware compromises women’s privacy](https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html) — Terra · Byte, 2023-03-06.
+- [Protesters barred after Maringá moves data center meeting](https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml) — C-Level, Folha de S.Paulo, 2026-11-30. Laura Intrieri.
+  - [Nina da Hora on who benefits from Brazil’s data centers](https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml) — 2026-11-28.
+  - [A power deal for Atibaia’s proposed R$3 billion data center](https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml) — 2026-11-27.
+- [Brazil’s stock exchange plans to settle share trades with a stablecoin](https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml) — Folha de S.Paulo, 2026-11-27. Laura Intrieri.
+- [Three Brazilian fintechs face investigation over illegal betting and fraud](https://www1.folha.uol.com.br/mercado/2026/11/operacao-mira-tres-fintechs-suspeitas-de-movimentar-dinheiro-de-apostas-ilegais-e-golpes.shtml) — Folha de S.Paulo, 2026-11-26. Laura Intrieri.
+- [Brazil’s planned supercomputer needs a US chip license, officials say](https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml) — C-Level, Folha de S.Paulo, 2026-11-19. Pedro S. Teixeira and Laura Intrieri.
+- [Ten days after a cyberattack at the Port of Santos](https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml) — C-Level, Folha de S.Paulo, 2026-11-16. Laura Intrieri.
+- [99Food changed restaurants’ menu photos with AI](https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml) — C-Level, Folha de S.Paulo, 2026-11-10. Laura Intrieri.
 
 ## Sources and scope
 

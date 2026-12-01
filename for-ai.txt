@@ -12,29 +12,39 @@ Bachelor’s degree in Public Administration from FGV EAESP. Postgraduate progra
 Laura reports primarily in Portuguese. The selected articles below are in Portuguese. An English edition of an earlier investigation is linked separately.
 
 SELECTED WORK
-A R$3 billion data center in Atibaia
-Folha de S.Paulo · C-Level | 2026-11-27 | Laura Intrieri
+Protesters barred after Maringá moves data center meeting
+C-Level, Folha de S.Paulo | 2026-11-30 | Laura Intrieri
+Residents who went to a presentation on a proposed R$1.4 billion data center could not enter the new venue. The mayor said the move was meant to protect investors.
+https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml
+Related: Nina da Hora on who benefits from Brazil’s data centers | 2026-11-28
+https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml
+Related: A power deal for Atibaia’s proposed R$3 billion data center | 2026-11-27
 https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml
 
-The port of Santos, ten days after a cyberattack
-Folha de S.Paulo · C-Level | 2026-11-16 | Laura Intrieri
+Brazil’s stock exchange plans to settle share trades with a stablecoin
+Folha de S.Paulo | 2026-11-27 | Laura Intrieri
+B3 vice president Luiz Masagão explained how the exchange wants to use Open BRL, a digital token pegged to Brazil’s currency. The plan still needed central bank approval.
+https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml
+
+Three Brazilian fintechs face investigation over illegal betting and fraud
+Folha de S.Paulo | 2026-11-26 | Laura Intrieri
+São Paulo investigators traced R$5.87 billion in credits across three groups as they examined suspicions that the companies handled proceeds from illegal betting, scams and other crimes.
+https://www1.folha.uol.com.br/mercado/2026/11/operacao-mira-tres-fintechs-suspeitas-de-movimentar-dinheiro-de-apostas-ilegais-e-golpes.shtml
+
+Brazil’s planned supercomputer needs a US chip license, officials say
+C-Level, Folha de S.Paulo | 2026-11-19 | Pedro S. Teixeira and Laura Intrieri
+Officials at Brazil’s science and foreign ministries explained how new US export controls affect the chips specified for a R$1 billion supercomputer.
+https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml
+
+Ten days after a cyberattack at the Port of Santos
+C-Level, Folha de S.Paulo | 2026-11-16 | Laura Intrieri
+Some systems were still offline. Port operators said they were scheduling routes, logging arrivals and processing invoices by hand.
 https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml
 
-When 99Food replaced restaurants’ menu photos
-Folha de S.Paulo · C-Level | 2026-11-10 | Laura Intrieri
+99Food changed restaurants’ menu photos with AI
+C-Level, Folha de S.Paulo | 2026-11-10 | Laura Intrieri
+Restaurant owners said the altered photos kept reappearing after they restored the originals. The delivery platform said it was reviewing its rules.
 https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml
-
-Bluesky’s plans for Brazilian users
-Folha de S.Paulo | 2024-09-06 | Laura Intrieri and Pedro S. Teixeira
-https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml
-
-Gambling links on Brazilian government websites
-Folha de S.Paulo | 2024-06-24 | Laura Intrieri
-https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml
-
-How stalkerware compromises women’s privacy
-Terra · Byte | 2023-03-06 | Laura Intrieri
-https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html
 
 EARLIER REPORTING IN ENGLISH
 American YouTuber participates in a chase inside a São Paulo military police vehicle

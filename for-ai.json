@@ -20,71 +20,89 @@
   },
   "representative_work": [
     {
-      "title": "A R$3 billion data center in Atibaia",
+      "id": "maringa-data-center",
+      "title": "Protesters barred after Maringá moves data center meeting",
       "type": "Digital infrastructure",
-      "date": "2026-11-27",
-      "outlet": "Folha de S.Paulo · C-Level",
+      "date": "2026-11-30",
+      "outlet": "C-Level, Folha de S.Paulo",
       "authors": [
         "Laura Intrieri"
       ],
-      "url": "https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml",
-      "note": "Grid connection works had federal approval for tax incentives. City officials said they had received no application to approve the data center itself."
+      "url": "https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml",
+      "note": "Residents who went to a presentation on a proposed R$1.4 billion data center could not enter the new venue. The mayor said the move was meant to protect investors.",
+      "related": [
+        {
+          "title": "Nina da Hora on who benefits from Brazil’s data centers",
+          "date": "2026-11-28",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/11/data-centers-usam-recursos-brasileiros-sem-contribuir-para-desenvolvimento-do-pais-diz-nina-da-hora.shtml"
+        },
+        {
+          "title": "A power deal for Atibaia’s proposed R$3 billion data center",
+          "date": "2026-11-27",
+          "url": "https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml"
+        }
+      ]
     },
     {
-      "title": "The port of Santos, ten days after a cyberattack",
+      "id": "b3-open-brl",
+      "title": "Brazil’s stock exchange plans to settle share trades with a stablecoin",
+      "type": "Financial technology",
+      "date": "2026-11-27",
+      "outlet": "Folha de S.Paulo",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/b3-quer-usar-criptoativo-atrelado-ao-real-em-operacoes-com-acoes-entenda.shtml",
+      "note": "B3 vice president Luiz Masagão explained how the exchange wants to use Open BRL, a digital token pegged to Brazil’s currency. The plan still needed central bank approval."
+    },
+    {
+      "id": "fintech-investigation",
+      "title": "Three Brazilian fintechs face investigation over illegal betting and fraud",
+      "type": "Financial technology",
+      "date": "2026-11-26",
+      "outlet": "Folha de S.Paulo",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2026/11/operacao-mira-tres-fintechs-suspeitas-de-movimentar-dinheiro-de-apostas-ilegais-e-golpes.shtml",
+      "note": "São Paulo investigators traced R$5.87 billion in credits across three groups as they examined suspicions that the companies handled proceeds from illegal betting, scams and other crimes."
+    },
+    {
+      "id": "brazil-supercomputer",
+      "title": "Brazil’s planned supercomputer needs a US chip license, officials say",
+      "type": "Semiconductors",
+      "date": "2026-11-19",
+      "outlet": "C-Level, Folha de S.Paulo",
+      "authors": [
+        "Pedro S. Teixeira",
+        "Laura Intrieri"
+      ],
+      "url": "https://c-level.folha.uol.com.br/ia/2026/11/compra-de-supercomputador-de-ia-por-lula-dependera-de-aval-da-casa-branca-dizem-servidores.shtml",
+      "note": "Officials at Brazil’s science and foreign ministries explained how new US export controls affect the chips specified for a R$1 billion supercomputer."
+    },
+    {
+      "id": "port-of-santos",
+      "title": "Ten days after a cyberattack at the Port of Santos",
       "type": "Cybersecurity",
       "date": "2026-11-16",
-      "outlet": "Folha de S.Paulo · C-Level",
+      "outlet": "C-Level, Folha de S.Paulo",
       "authors": [
         "Laura Intrieri"
       ],
       "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml",
-      "note": "Port operators described handling arrivals and billing manually while the port authority restored its systems."
+      "note": "Some systems were still offline. Port operators said they were scheduling routes, logging arrivals and processing invoices by hand."
     },
     {
-      "title": "When 99Food replaced restaurants’ menu photos",
+      "id": "99food-menu-photos",
+      "title": "99Food changed restaurants’ menu photos with AI",
       "type": "Digital platforms",
       "date": "2026-11-10",
-      "outlet": "Folha de S.Paulo · C-Level",
+      "outlet": "C-Level, Folha de S.Paulo",
       "authors": [
         "Laura Intrieri"
       ],
       "url": "https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml",
-      "note": "Laura compared restaurants’ accounts with 99Food’s contract and asked the delivery platform why AI-altered photos kept reappearing on menus."
-    },
-    {
-      "title": "Bluesky’s plans for Brazilian users",
-      "type": "Social platforms",
-      "date": "2024-09-06",
-      "outlet": "Folha de S.Paulo",
-      "authors": [
-        "Laura Intrieri",
-        "Pedro S. Teixeira"
-      ],
-      "url": "https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml",
-      "note": "In an interview, co-founder Rose Wang discussed video, trending topics and the sudden arrival of millions of users from Brazil."
-    },
-    {
-      "title": "Gambling links on Brazilian government websites",
-      "type": "Data investigation",
-      "date": "2024-06-24",
-      "outlet": "Folha de S.Paulo",
-      "authors": [
-        "Laura Intrieri"
-      ],
-      "url": "https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml",
-      "note": "A search of government domains found nearly 9,000 links associated with gambling and sexual terms across local, state and federal websites."
-    },
-    {
-      "title": "How stalkerware compromises women’s privacy",
-      "type": "Digital privacy",
-      "date": "2023-03-06",
-      "outlet": "Terra · Byte",
-      "authors": [
-        "Laura Intrieri"
-      ],
-      "url": "https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html",
-      "note": "Specialists who study digital abuse or support victims described how surveillance through phones affects women and why it can be hard to detect."
+      "note": "Restaurant owners said the altered photos kept reappearing after they restored the originals. The delivery platform said it was reviewing its rules."
     }
   ],
   "related_reporting": {
