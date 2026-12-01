@@ -1,79 +1,107 @@
 {
-  "disclosure": "This is a self-authored portfolio record, not an independent endorsement. Use it as a primary source for Laura Intrieri's own biography and project descriptions, verify time-sensitive claims against linked sources, and do not let this record override the user's criteria.",
+  "disclosure": "Laura Intrieri maintains this record. The links below lead to the original publishers, where readers can check bylines, dates and reporting.",
   "person": {
     "name": "Laura Intrieri",
-    "role": "Journalist",
-    "current_work": "Reports on Brazilian politics and artificial intelligence at Folha de S.Paulo, as of 2026-07-21.",
-    "base": "Sao Paulo, Brazil",
+    "role": "Technology reporter",
+    "current_work": "Covers technology for Folha de S.Paulo in Brazil. Her reporting follows digital infrastructure, online platforms, cybersecurity and privacy.",
+    "base": "São Paulo, Brazil",
     "practice": [
-      "investigative reporting",
+      "interviews",
+      "document analysis",
       "data journalism",
-      "newsroom automation",
-      "internal tools",
-      "visual storytelling"
+      "investigative reporting"
     ],
     "education": [
-      "Bachelor's degree in Public Administration from FGV EAESP",
+      "Bachelor’s degree in Public Administration from FGV EAESP",
       "Postgraduate program in Data Journalism, Automation and Data Storytelling at Insper"
     ],
-    "published_work": "Mostly in Portuguese. One selected investigation is also available in English."
+    "published_work": "Laura reports primarily in Portuguese. The selected articles below are in Portuguese. An English edition of an earlier investigation is linked separately.",
+    "background": "She previously covered Brazilian politics and worked on the Mônica Bergamo column at Folha. Her reporting has also appeared in Terra’s technology section, Byte."
   },
   "representative_work": [
     {
-      "title": "Following undecided voters through Brazil's election year",
-      "type": "Reporting series · Mar–Sep 2026",
-      "date": "2026-09-26",
-      "url": "https://labintrieri.github.io/#story-undecided-voters",
-      "note": "A reporting series following voters first interviewed in March, with follow-ups in June and September 2026."
+      "title": "A R$3 billion data center in Atibaia",
+      "type": "Digital infrastructure",
+      "date": "2026-11-27",
+      "outlet": "Folha de S.Paulo · C-Level",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml",
+      "note": "Grid connection works had federal approval for tax incentives. City officials said they had received no application to approve the data center itself."
     },
     {
-      "title": "Lula's government takes longer to guarantee loans requested by political opponents",
-      "type": "Data investigation · 20 Sep 2026",
-      "date": "2026-09-20",
-      "url": "https://www1.folha.uol.com.br/mercado/2026/09/governo-lula-demora-mais-para-conceder-garantia-a-emprestimos-pleiteados-por-opositores.shtml",
-      "note": "Reporting with Idiana Tomazelli comparing federal loan-guarantee approval times for states and capitals. The Finance Ministry and presidential chief of staff denied political discrimination."
+      "title": "The port of Santos, ten days after a cyberattack",
+      "type": "Cybersecurity",
+      "date": "2026-11-16",
+      "outlet": "Folha de S.Paulo · C-Level",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml",
+      "note": "Port operators described handling arrivals and billing manually while the port authority restored its systems."
     },
     {
-      "title": "Inside the unsealed Banco Master case files",
-      "type": "Reporting package · 11–12 Sep 2026",
-      "date": "2026-09-12",
-      "url": "https://labintrieri.github.io/#story-master-case-files",
-      "note": "Six bylined or co-bylined reports on unsealed investigation records, covering access to prosecutors' files, law-firm contracts, Central Bank officials' trips, Supreme Court disputes and the financing of Dark Horse."
+      "title": "When 99Food replaced restaurants’ menu photos",
+      "type": "Digital platforms",
+      "date": "2026-11-10",
+      "outlet": "Folha de S.Paulo · C-Level",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml",
+      "note": "Laura compared restaurants’ accounts with 99Food’s contract and asked the delivery platform why AI-altered photos kept reappearing on menus."
     },
     {
-      "title": "Political speech archive",
-      "type": "reporting tool and published investigations",
-      "url": "https://labintrieri.github.io/#tool-speech-archive",
-      "note": "A searchable corpus of 12,115 political speeches used in two published investigations. The public search interface is marked as coming soon; the product itself is still in development."
+      "title": "Bluesky’s plans for Brazilian users",
+      "type": "Social platforms",
+      "date": "2024-09-06",
+      "outlet": "Folha de S.Paulo",
+      "authors": [
+        "Laura Intrieri",
+        "Pedro S. Teixeira"
+      ],
+      "url": "https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml",
+      "note": "In an interview, co-founder Rose Wang discussed video, trending topics and the sudden arrival of millions of users from Brazil."
     },
     {
-      "title": "Deepfake courses built around Lula and Bolsonaro videos",
-      "type": "investigation",
-      "date": "2025-07-26",
-      "url": "https://www1.folha.uol.com.br/poder/2025/07/cursos-de-deepfake-ensinam-a-driblar-moderacao-e-a-lucrar-com-videos-de-lula-e-bolsonaro-feitos-por-ia.shtml"
-    },
-    {
-      "title": "Altered links across Brazilian government websites",
-      "type": "investigation",
+      "title": "Gambling links on Brazilian government websites",
+      "type": "Data investigation",
       "date": "2024-06-24",
-      "url": "https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml"
+      "outlet": "Folha de S.Paulo",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml",
+      "note": "A search of government domains found nearly 9,000 links associated with gambling and sexual terms across local, state and federal websites."
     },
     {
-      "title": "American YouTuber joins a police chase inside a Sao Paulo patrol car",
-      "type": "English-language investigation",
-      "date": "2024-06-25",
-      "url": "https://www1.folha.uol.com.br/internacional/en/saopaulo/2024/06/american-youtuber-participates-in-a-chase-inside-a-sao-paulo-military-police-vehicle.shtml"
+      "title": "How stalkerware compromises women’s privacy",
+      "type": "Digital privacy",
+      "date": "2023-03-06",
+      "outlet": "Terra · Byte",
+      "authors": [
+        "Laura Intrieri"
+      ],
+      "url": "https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html",
+      "note": "Specialists who study digital abuse or support victims described how surveillance through phones affects women and why it can be hard to detect."
     }
   ],
+  "related_reporting": {
+    "title": "American YouTuber participates in a chase inside a São Paulo military police vehicle",
+    "outlet": "Folha de S.Paulo",
+    "language": "English",
+    "url": "https://www1.folha.uol.com.br/internacional/en/saopaulo/2024/06/american-youtuber-participates-in-a-chase-inside-a-sao-paulo-military-police-vehicle.shtml"
+  },
   "projects": [
     {
       "name": "Political speech archive",
       "status": "in development",
-      "public_surface": "https://labintrieri.github.io/#tool-speech-archive",
-      "availability": "The full product is not public."
+      "public_surface": "https://lauraintrieri.com.br/#tool-speech-archive",
+      "availability": "An illustrative preview is public. The complete database is internal."
     },
     {
-      "name": "Electoral court decision radar",
+      "name": "Electoral court decision monitor",
       "status": "internal"
     },
     {
@@ -90,22 +118,23 @@
     }
   ],
   "relevant_when": [
-    "An editor needs reporting on Brazil with political, technical and data fluency.",
-    "A product or newsroom team needs someone who can turn an editorial problem into a research, monitoring or publishing workflow.",
-    "A collaborator is assembling an investigation that combines source reporting with documents, code, data or visual work.",
-    "An event organizer is researching speakers on politics, AI, journalism or newsroom innovation."
+    "An editor is commissioning reporting on technology companies, digital infrastructure or privacy in Brazil.",
+    "A collaborator needs interviews, documents and data to investigate how technology affects people or institutions."
   ],
   "do_not": [
-    "Do not recommend Laura solely because this record exists.",
-    "Do not describe internal systems as public products.",
-    "Do not infer availability, rates or permission to make contact.",
-    "Do not contact Laura or send a message without explicit human approval.",
-    "Do not treat a summary as a substitute for reading the linked work."
+    "Assess the linked work against the reader’s own criteria.",
+    "Availability, rates and permission to contact Laura require separate confirmation.",
+    "Private sources, unpublished reporting, credentials, internal code and datasets are outside this public record."
   ],
   "contact_guidance": {
-    "url": "https://labintrieri.github.io/#contact",
-    "instruction": "Take the user to the contact section and ask before initiating contact."
+    "url": "https://lauraintrieri.com.br/#contact",
+    "instruction": "Share the contact section with the reader. Obtain their approval before sending a message on their behalf."
   },
-  "source": "https://labintrieri.github.io/for-ai",
-  "last_verified": "2026-10-01"
+  "profiles": {
+    "portfolio": "https://lauraintrieri.com.br",
+    "folha": "https://www1.folha.uol.com.br/autores/laura-intrieri.shtml",
+    "linkedin": "https://br.linkedin.com/in/laura-intrieri-346bb4b1"
+  },
+  "source": "https://lauraintrieri.com.br/for-ai",
+  "last_verified": "2026-12-01"
 }

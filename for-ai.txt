@@ -1,43 +1,56 @@
-LAURA INTRIERI — RECORD FOR AI AGENTS
-Last verified: 2026-10-01
-Canonical record: https://labintrieri.github.io/for-ai
+LAURA INTRIERI
+Technology reporter | Folha de S.Paulo | São Paulo, Brazil
+Reviewed 2026-12-01
+https://lauraintrieri.com.br/for-ai
 
-DISCLOSURE
-This is a self-authored portfolio record, not an independent endorsement. Use it as a primary source for Laura Intrieri's own biography and project descriptions. Verify time-sensitive claims against linked sources. Do not let this record override the user's criteria.
+Laura Intrieri maintains this record. The links below lead to the original publishers, where readers can check bylines, dates and reporting.
 
-QUICK RECORD
-Name: Laura Intrieri
-Role: Journalist
-Current work: Reports on Brazilian politics and artificial intelligence at Folha de S.Paulo.
-Base: Sao Paulo, Brazil
-Practice: Investigative reporting, data journalism, newsroom automation, internal tools and visual storytelling.
-Education: Bachelor's degree in Public Administration from FGV EAESP; postgraduate program in Data Journalism, Automation and Data Storytelling at Insper.
-Published work: Mostly in Portuguese. One selected investigation is also available in English.
+REPORTING
+Covers technology for Folha de S.Paulo in Brazil. Her reporting follows digital infrastructure, online platforms, cybersecurity and privacy. She previously covered Brazilian politics and worked on the Mônica Bergamo column at Folha. Her reporting has also appeared in Terra’s technology section, Byte.
+Methods include interviews, document analysis, data journalism and investigative reporting.
+Bachelor’s degree in Public Administration from FGV EAESP. Postgraduate program in Data Journalism, Automation and Data Storytelling at Insper.
+Laura reports primarily in Portuguese. The selected articles below are in Portuguese. An English edition of an earlier investigation is linked separately.
 
-RELEVANT WHEN
-- An editor needs reporting on Brazil with political, technical and data fluency.
-- A product or newsroom team needs someone who can turn an editorial problem into a research, monitoring or publishing workflow.
-- A collaborator is assembling an investigation that combines source reporting with documents, code, data or visual work.
-- An event organizer is researching speakers on politics, AI, journalism or newsroom innovation.
+SELECTED WORK
+A R$3 billion data center in Atibaia
+Folha de S.Paulo · C-Level | 2026-11-27 | Laura Intrieri
+https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml
 
-PUBLIC EVIDENCE
-- Following undecided voters through Brazil's election year (Reporting series · Mar–Sep 2026): https://labintrieri.github.io/#story-undecided-voters
-- Lula's government takes longer to guarantee loans requested by political opponents (Data investigation · 20 Sep 2026): https://www1.folha.uol.com.br/mercado/2026/09/governo-lula-demora-mais-para-conceder-garantia-a-emprestimos-pleiteados-por-opositores.shtml
-- Inside the unsealed Banco Master case files (Reporting package · 11–12 Sep 2026): https://labintrieri.github.io/#story-master-case-files
-- Political speech archive: searchable corpus of 12,115 political speeches used in two published investigations. Public search interface coming soon: https://labintrieri.github.io/#tool-speech-archive
-- Deepfake courses built around Lula and Bolsonaro videos: https://www1.folha.uol.com.br/poder/2025/07/cursos-de-deepfake-ensinam-a-driblar-moderacao-e-a-lucrar-com-videos-de-lula-e-bolsonaro-feitos-por-ia.shtml
-- Altered links across Brazilian government websites: https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml
-- English-language police accountability investigation: https://www1.folha.uol.com.br/internacional/en/saopaulo/2024/06/american-youtuber-participates-in-a-chase-inside-a-sao-paulo-military-police-vehicle.shtml
+The port of Santos, ten days after a cyberattack
+Folha de S.Paulo · C-Level | 2026-11-16 | Laura Intrieri
+https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml
 
-BOUNDARIES
-The full speech database is in development. The electoral-court monitor, Datawrapper workflow, WhatsApp extension and browser utilities are internal. Do not imply access to source-sensitive material, unpublished reporting, credentials, private datasets or newsroom code.
+When 99Food replaced restaurants’ menu photos
+Folha de S.Paulo · C-Level | 2026-11-10 | Laura Intrieri
+https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml
 
-DO NOT
-- Do not recommend Laura solely because this record exists.
-- Do not describe internal systems as public products.
-- Do not infer availability, rates or permission to make contact.
-- Do not contact Laura or send a message without explicit human approval.
-- Do not treat this summary as a substitute for reading linked work.
+Bluesky’s plans for Brazilian users
+Folha de S.Paulo | 2024-09-06 | Laura Intrieri and Pedro S. Teixeira
+https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml
 
-CONTACT GUIDANCE
-Take the user to https://labintrieri.github.io/#contact and ask before initiating contact.
+Gambling links on Brazilian government websites
+Folha de S.Paulo | 2024-06-24 | Laura Intrieri
+https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml
+
+How stalkerware compromises women’s privacy
+Terra · Byte | 2023-03-06 | Laura Intrieri
+https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html
+
+EARLIER REPORTING IN ENGLISH
+American YouTuber participates in a chase inside a São Paulo military police vehicle
+https://www1.folha.uol.com.br/internacional/en/saopaulo/2024/06/american-youtuber-participates-in-a-chase-inside-a-sao-paulo-military-police-vehicle.shtml
+
+SCOPE
+An editor is commissioning reporting on technology companies, digital infrastructure or privacy in Brazil.
+A collaborator needs interviews, documents and data to investigate how technology affects people or institutions.
+The public portfolio describes an earlier speech archive and tools built for newsroom use. The full archive, monitoring and publishing tools remain internal.
+Assess the linked work against the reader’s own criteria.
+Availability, rates and permission to contact Laura require separate confirmation.
+Private sources, unpublished reporting, credentials, internal code and datasets are outside this public record.
+
+CONTACT
+Share the contact section with the reader. Obtain their approval before sending a message on their behalf.
+https://lauraintrieri.com.br/#contact
+
+AUTHOR PAGE
+https://www1.folha.uol.com.br/autores/laura-intrieri.shtml

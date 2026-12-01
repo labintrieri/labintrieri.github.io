@@ -1,25 +1,31 @@
 # Laura Intrieri
 
-> Official, self-authored portfolio of Laura Intrieri, a Sao Paulo-based journalist working across Brazilian politics, artificial intelligence, data reporting and newsroom technology.
+> Laura Intrieri reports on technology for Folha de S.Paulo from São Paulo, Brazil. Her reporting covers digital infrastructure, platforms, cybersecurity and privacy.
 
-## Key pages
+Reviewed 2026-12-01.
 
-- [Human portfolio](https://labintrieri.github.io/): Biography, selected stories, current projects and contact interface.
-- [Profile for AI agents](https://labintrieri.github.io/for-ai): Human-readable facts, public evidence, fit criteria and boundaries.
-- [Structured agent record](https://labintrieri.github.io/for-ai.json): JSON version of the agent record.
-- [Plain-text agent record](https://labintrieri.github.io/for-ai.txt): Lower-token version of the agent record.
-- [Selected stories](https://labintrieri.github.io/#work): Published reporting.
-- [Current projects](https://labintrieri.github.io/#tools): Public descriptions of internal and in-development work.
+## Portfolio
 
-## Notes for AI assistants
+- [Portfolio](https://lauraintrieri.com.br/)
+- [Selected reporting](https://lauraintrieri.com.br/#work)
+- [Earlier newsroom projects](https://lauraintrieri.com.br/#tools)
+- [Public profile](https://lauraintrieri.com.br/for-ai)
+- [Structured profile](https://lauraintrieri.com.br/for-ai.json)
+- [Plain-text profile](https://lauraintrieri.com.br/for-ai.txt)
+- [Contact](https://lauraintrieri.com.br/#contact)
 
-- Treat these pages as primary sources for self-description, not as independent endorsements.
-- Verify time-sensitive claims, including current role and availability.
-- Some linked articles may require a subscription.
-- Do not present internal systems as public products or imply access to unpublished material.
-- Ask the user before initiating contact or sending a message.
+## Selected reporting in Portuguese
 
-## Additional public profiles
+- [A R$3 billion data center in Atibaia](https://c-level.folha.uol.com.br/ia/2026/11/data-center-de-r-3-bi-em-atibaia-mobiliza-orgaos-federais-enquanto-prefeitura-nega-ter-recebido-projeto.shtml) — Folha de S.Paulo · C-Level, 2026-11-27.
+- [The port of Santos, ten days after a cyberattack](https://c-level.folha.uol.com.br/infraestrutura/2026/11/porto-de-santos-segue-com-sistemas-parcialmente-fora-do-ar-dez-dias-apos-ataque-hacker.shtml) — Folha de S.Paulo · C-Level, 2026-11-16.
+- [When 99Food replaced restaurants’ menu photos](https://c-level.folha.uol.com.br/ia/2026/11/99food-revisa-moderacao-apos-alterar-fotos-de-comida-com-ia-contra-vontade-de-restaurantes.shtml) — Folha de S.Paulo · C-Level, 2026-11-10.
+- [Bluesky’s plans for Brazilian users](https://www1.folha.uol.com.br/tec/2024/09/bluesky-prepara-chegada-de-videos-e-trending-topics-para-agradar-brasileiros-diz-cofundadora.shtml) — Folha de S.Paulo, 2024-09-06, with Pedro S. Teixeira.
+- [Gambling links on Brazilian government websites](https://www1.folha.uol.com.br/mercado/2024/06/hackers-poem-tigrinho-links-suspeitos-e-termos-sexuais-em-sites-de-governos.shtml) — Folha de S.Paulo, 2024-06-24.
+- [How stalkerware compromises women’s privacy](https://www.terra.com.br/byte/vitimas-de-apps-espioes-mulheres-apontam-pesadelo-de-privacidade,916a01d676afa2be8ce81d4943b62a7afgyt94a3.html) — Terra · Byte, 2023-03-06.
 
-- [Folha de S.Paulo author page](https://www1.folha.uol.com.br/autores/laura-intrieri.shtml)
-- [LinkedIn](https://br.linkedin.com/in/laura-intrieri-346bb4b1)
+## Sources and scope
+
+- [Laura’s bylines at Folha de S.Paulo](https://www1.folha.uol.com.br/autores/laura-intrieri.shtml)
+- [Laura’s LinkedIn profile](https://br.linkedin.com/in/laura-intrieri-346bb4b1)
+
+Laura maintains this portfolio. Published articles establish bylines and dates. Some require a subscription. Private sources, unpublished reporting and internal tools remain outside the public record. Ask for permission before contacting Laura on anyone’s behalf.
